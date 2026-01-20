@@ -4,7 +4,6 @@ Tu biblioteca de juegos **unificada, rápida y con estilo**
 Organiza todos tus juegos (Steam, Epic, GOG, manuales…), trackea tus horas jugadas y descarga carátulas automáticas en alta resolución gracias a **SteamGridDB**.
 
 ![Vista principal de Nexus Launcher](https://i.imgur.com/TU_SCREENSHOT_AQUI.png)
-*(Pon aquí tu screenshot favorito del launcher en acción)*
 
 ## ¿Por qué Nexus Launcher?
 
@@ -31,8 +30,3 @@ Organiza todos tus juegos (Steam, Epic, GOG, manuales…), trackea tus horas jug
 2. Ejecuta `NexusLauncher.exe`
 3. Ve a **Escanear Carpeta** → selecciona tu carpeta de juegos (ej: `C:\Program Files (x86)\Steam\steamapps\common`)
 4. ¡Disfruta! Las carátulas se descargan solas (necesitas conexión la primera vez).
-
-**Opcional:** Si quieres compilarlo tú mismo:
-```bash
-pip install customtkinter pillow requests
-pyinstaller --onefile --windowed --name NexusLauncher --icon=icono.ico nexus_launcher.py
